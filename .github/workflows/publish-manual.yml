@@ -37,6 +37,7 @@ jobs:
           NEXT_PUBLIC_SENTRY_DSN: ${{ secrets.SENTRY_DSN }}
           SENTRY_DSN: ${{ secrets.SENTRY_DSN }}
           NEXT_PUBLIC_HCAPTCHA_SITEKEY: ${{ secrets.NEXT_PUBLIC_HCAPTCHA_SITEKEY }}
+          NEXT_PUBLIC_TURNSTILE_SITEKEY: ${{ secrets.NEXT_PUBLIC_TURNSTILE_SITEKEY }}
           NEXT_PUBLIC_SOURCE_COMMIT: ${{ github.sha }}
           NEXT_PUBLIC_TAG: ${{ env.RELEASE_TAG }}
       - name: Set up Docker Buildx
